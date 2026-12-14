@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Large datasets and raw videos (keep locally, do not push to GitHub)
+data/
+dataset/
+
+# Generated outputs, intermediate tracking frames, and evaluation videos
+outputs/
+
+# Base pretrained YOLO weights (auto-downloaded by ultralytics)
+yolov8*.pt
+
+# Unused/experimental training runs
+models/trained_models/gripper_detector_corrected_all/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log
